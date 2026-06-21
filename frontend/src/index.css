@@ -1,0 +1,9 @@
+/* frontend/src/index.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* If you want some custom global CSS, write it here **without** @apply.
+   For example, you could set a background colour:
+   body { background-color: #f9fafb; }
+   but you do NOT need to reference Tailwind utilities here. */
